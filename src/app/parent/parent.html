@@ -1,0 +1,11 @@
+<div class="parent-container">
+	<h2 class="parent-header">Parent Component</h2>
+
+	<h3>Parent Items:</h3>
+	<ul class="parent-items">
+		<li *ngFor="let item of parentItems">{{ item }}</li>
+	</ul>
+
+	<!-- place child inside parent so styles show relation -->
+	<app-child (childEvent)="onChildEvent($event)"></app-child>
+</div>

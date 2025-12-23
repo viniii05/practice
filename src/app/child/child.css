@@ -1,0 +1,39 @@
+/* Child component styles: card-like box that demonstrates it's inside the parent */
+.child-card {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	padding: 14px;
+	border-radius: 8px;
+	border: 1px dashed #a9d0ff;
+	background: linear-gradient(180deg, #ffffff 0%, #f3fbff 100%);
+	transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.child-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 10px 24px rgba(14, 82, 160, 0.12);
+	border-color: #66b0ff;
+}
+
+.child-input {
+	padding: 8px 10px;
+	border: 1px solid #dceffd;
+	border-radius: 6px;
+	outline: none;
+}
+
+.child-button {
+	align-self: flex-start;
+	padding: 8px 12px;
+	border-radius: 6px;
+	border: none;
+	background: #0b63d6;
+	color: #fff;
+	cursor: pointer;
+}
+
+.child-button:active {
+	transform: translateY(1px);
+}
+
