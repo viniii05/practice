@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+    <h2>Welcome to your Dashboard</h2>
+    <p>You're logged in successfully!</p>
+
+    <!-- Display user account information -->
+    <p>Your account details:</p>
+    <div th:if="${account != null}">
+        <ul>
+            <li>Account Number: <span th:text="${account.accountNumber}"></span></li>
+            <li>Account Holder: <span th:text="${account.accountHolderName}"></span></li>
+            <li>Balance: $<span th:text="${account.balance}"></span></li>
+        </ul>
+    </div>
+    <div th:if="${account == null}">
+        <p>No account found for the logged-in user.</p>
+    </div>
+
+    <p><a href="/logout">Logout</a></p>
+</body>
+</html>

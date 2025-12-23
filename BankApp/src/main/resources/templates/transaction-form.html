@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<title>Transactions</title>
+</head>
+
+<body>
+	<h2>Deposit / Withdraw / Transfer</h2>
+
+	@{/transactions/deposit}
+	<label>Account #:</label>
+	<input name="accountNumber" />
+	<label>Amount:</label>
+	<input th:field="*{amount}" />
+	<label>Description:</label>
+	<input th:field="*{description}" />
+	<button type="submit">Deposit</button>
+	</form>
+
+	@{/transactions/withdraw}
+	<label>Account #:</label>
+	<input name="accountNumber" />
+	<label>Amount:</label>
+	<input th:field="*{amount}" />
+	<label>Description:</label>
+	<input th:field="*{description}" />
+	<button type="submit">Withdraw</button>
+	</form>
+
+	@{/transactions/transfer}
+	<label>From Account #:</label>
+	<input name="fromAccount" />
+	<label>To Account #:</label>
+	<input name="toAccount" />
+	<label>Amount:</label>
+	<input name="amount" />
+	<label>Description:</label>
+	<input name="description" />
+	<button type="submit">Transfer</button>
+	</form>
+</body>
+
+</html>

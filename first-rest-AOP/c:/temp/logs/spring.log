@@ -1,0 +1,131 @@
+
+2025-12-02 12:00:57 | INFO  | com.tcs.boot.FirstRestApplicationAOP | Starting FirstRestApplicationAOP using Java 17.0.13 with PID 896402 (/home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/first-rest-AOP/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/first-rest-AOP)
+2025-12-02 12:00:57 | INFO  | com.tcs.boot.FirstRestApplicationAOP | No active profile set, falling back to 1 default profile: "default"
+2025-12-02 12:00:58 | INFO  | org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor | Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-02 12:00:58 | INFO  | org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor | For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-02 12:00:59 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-02 12:00:59 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Finished Spring Data repository scanning in 61 ms. Found 3 JPA repository interfaces.
+2025-12-02 12:01:00 | INFO  | org.springframework.boot.web.embedded.tomcat.TomcatWebServer | Tomcat initialized with port 8090 (http)
+2025-12-02 12:01:00 | INFO  | org.apache.catalina.core.StandardService | Starting service [Tomcat]
+2025-12-02 12:01:00 | INFO  | org.apache.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 12:01:00 | INFO  | org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] | Initializing Spring embedded WebApplicationContext
+2025-12-02 12:01:00 | INFO  | org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext | Root WebApplicationContext: initialization completed in 2915 ms
+2025-12-02 12:01:01 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Starting...
+2025-12-02 12:01:01 | INFO  | com.zaxxer.hikari.pool.HikariPool | HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3e1ef2a3
+2025-12-02 12:01:01 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Start completed.
+2025-12-02 12:01:01 | INFO  | org.hibernate.jpa.internal.util.LogHelper | HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-02 12:01:02 | INFO  | org.hibernate.Version | HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-02 12:01:02 | INFO  | org.hibernate.cache.internal.RegionFactoryInitiator | HHH000026: Second-level cache disabled
+2025-12-02 12:01:02 | INFO  | org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo | No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-02 12:01:02 | WARN  | org.hibernate.orm.deprecation | HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-02 12:01:02 | WARN  | org.hibernate.orm.deprecation | HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-02 12:01:03 | INFO  | org.hibernate.orm.connections.pooling | HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-02 12:01:04 | INFO  | org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator | HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-02 12:01:04 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-02 12:01:05 | WARN  | org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration | spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-02 12:01:05 | INFO  | org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping | Adding welcome page: class path resource [static/index.html]
+2025-12-02 12:01:06 | INFO  | org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer | LiveReload server is running on port 35729
+2025-12-02 12:01:06 | INFO  | org.springframework.boot.web.embedded.tomcat.TomcatWebServer | Tomcat started on port 8090 (http) with context path '/'
+2025-12-02 12:01:06 | INFO  | com.tcs.boot.FirstRestApplicationAOP | Started FirstRestApplicationAOP in 9.561 seconds (process running for 10.889)
+2025-12-02 12:02:20 | INFO  | org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener | Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-02 12:02:20 | INFO  | org.springframework.boot.web.embedded.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 12:02:20 | INFO  | org.springframework.boot.web.embedded.tomcat.GracefulShutdown | Graceful shutdown complete
+2025-12-02 12:02:20 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-02 12:02:20 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Shutdown initiated...
+2025-12-02 12:02:20 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Shutdown completed.
+2025-12-02 12:02:21 | INFO  | com.tcs.boot.FirstRestApplicationAOP | Starting FirstRestApplicationAOP using Java 17.0.13 with PID 896402 (/home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/first-rest-AOP/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/first-rest-AOP)
+2025-12-02 12:02:21 | INFO  | com.tcs.boot.FirstRestApplicationAOP | No active profile set, falling back to 1 default profile: "default"
+2025-12-02 12:02:21 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-02 12:02:21 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Finished Spring Data repository scanning in 14 ms. Found 3 JPA repository interfaces.
+2025-12-02 12:02:21 | INFO  | org.springframework.boot.web.embedded.tomcat.TomcatWebServer | Tomcat initialized with port 8090 (http)
+2025-12-02 12:02:21 | INFO  | org.apache.catalina.core.StandardService | Starting service [Tomcat]
+2025-12-02 12:02:21 | INFO  | org.apache.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 12:02:21 | INFO  | org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] | Initializing Spring embedded WebApplicationContext
+2025-12-02 12:02:21 | INFO  | org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext | Root WebApplicationContext: initialization completed in 467 ms
+2025-12-02 12:02:21 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-2 - Starting...
+2025-12-02 12:02:21 | INFO  | com.zaxxer.hikari.pool.HikariPool | HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@27584c33
+2025-12-02 12:02:21 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-2 - Start completed.
+2025-12-02 12:02:21 | INFO  | org.hibernate.jpa.internal.util.LogHelper | HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-02 12:02:21 | INFO  | org.hibernate.cache.internal.RegionFactoryInitiator | HHH000026: Second-level cache disabled
+2025-12-02 12:02:21 | INFO  | org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo | No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-02 12:02:21 | WARN  | org.hibernate.orm.deprecation | HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-02 12:02:21 | WARN  | org.hibernate.orm.deprecation | HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-02 12:02:21 | INFO  | org.hibernate.orm.connections.pooling | HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-2)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-02 12:02:21 | INFO  | org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator | HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-02 12:02:21 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-02 12:02:22 | WARN  | org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration | spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-02 12:02:22 | INFO  | org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping | Adding welcome page: class path resource [static/index.html]
+2025-12-02 12:02:22 | INFO  | org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer | LiveReload server is running on port 35729
+2025-12-02 12:02:22 | INFO  | org.springframework.boot.web.embedded.tomcat.TomcatWebServer | Tomcat started on port 8090 (http) with context path '/'
+2025-12-02 12:02:22 | INFO  | com.tcs.boot.FirstRestApplicationAOP | Started FirstRestApplicationAOP in 1.846 seconds (process running for 87.288)
+2025-12-02 12:02:22 | INFO  | org.springframework.boot.devtools.autoconfigure.ConditionEvaluationDeltaLoggingListener | Condition evaluation unchanged
+2025-12-02 12:02:24 | INFO  | org.springframework.boot.admin.SpringApplicationAdminMXBeanRegistrar$SpringApplicationAdmin | Application shutdown requested.
+2025-12-02 12:02:24 | INFO  | org.springframework.boot.web.embedded.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 12:02:24 | INFO  | org.springframework.boot.web.embedded.tomcat.GracefulShutdown | Graceful shutdown complete
+2025-12-02 12:02:24 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-02 12:02:24 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-2 - Shutdown initiated...
+2025-12-02 12:02:24 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-2 - Shutdown completed.
+2025-12-02 12:02:26 | INFO  | com.tcs.boot.FirstRestApplicationAOP | Starting FirstRestApplicationAOP using Java 17.0.13 with PID 902747 (/home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/first-rest-AOP/target/classes started by labuser in /home/labuser/Documents/workspace-spring-tools-for-eclipse-4.32.1.RELEASE/first-rest-AOP)
+2025-12-02 12:02:26 | INFO  | com.tcs.boot.FirstRestApplicationAOP | No active profile set, falling back to 1 default profile: "default"
+2025-12-02 12:02:26 | INFO  | org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor | Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2025-12-02 12:02:26 | INFO  | org.springframework.boot.devtools.env.DevToolsPropertyDefaultsPostProcessor | For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2025-12-02 12:02:28 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2025-12-02 12:02:28 | INFO  | org.springframework.data.repository.config.RepositoryConfigurationDelegate | Finished Spring Data repository scanning in 66 ms. Found 3 JPA repository interfaces.
+2025-12-02 12:02:29 | INFO  | org.springframework.boot.web.embedded.tomcat.TomcatWebServer | Tomcat initialized with port 8090 (http)
+2025-12-02 12:02:29 | INFO  | org.apache.catalina.core.StandardService | Starting service [Tomcat]
+2025-12-02 12:02:29 | INFO  | org.apache.catalina.core.StandardEngine | Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-02 12:02:29 | INFO  | org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] | Initializing Spring embedded WebApplicationContext
+2025-12-02 12:02:29 | INFO  | org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext | Root WebApplicationContext: initialization completed in 2733 ms
+2025-12-02 12:02:29 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Starting...
+2025-12-02 12:02:30 | INFO  | com.zaxxer.hikari.pool.HikariPool | HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@28c28727
+2025-12-02 12:02:30 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Start completed.
+2025-12-02 12:02:30 | INFO  | org.hibernate.jpa.internal.util.LogHelper | HHH000204: Processing PersistenceUnitInfo [name: default]
+2025-12-02 12:02:30 | INFO  | org.hibernate.Version | HHH000412: Hibernate ORM core version 6.6.36.Final
+2025-12-02 12:02:30 | INFO  | org.hibernate.cache.internal.RegionFactoryInitiator | HHH000026: Second-level cache disabled
+2025-12-02 12:02:30 | INFO  | org.springframework.orm.jpa.persistenceunit.SpringPersistenceUnitInfo | No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-12-02 12:02:31 | WARN  | org.hibernate.orm.deprecation | HHH90000025: MySQL8Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2025-12-02 12:02:31 | WARN  | org.hibernate.orm.deprecation | HHH90000026: MySQL8Dialect has been deprecated; use org.hibernate.dialect.MySQLDialect instead
+2025-12-02 12:02:31 | INFO  | org.hibernate.orm.connections.pooling | HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-12-02 12:02:32 | INFO  | org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator | HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-12-02 12:02:32 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-12-02 12:02:33 | WARN  | org.springframework.boot.autoconfigure.orm.jpa.JpaBaseConfiguration$JpaWebConfiguration | spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-12-02 12:02:33 | INFO  | org.springframework.boot.autoconfigure.web.servlet.WelcomePageHandlerMapping | Adding welcome page: class path resource [static/index.html]
+2025-12-02 12:02:33 | INFO  | org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer | LiveReload server is running on port 35729
+2025-12-02 12:02:33 | INFO  | org.springframework.boot.web.embedded.tomcat.TomcatWebServer | Tomcat started on port 8090 (http) with context path '/'
+2025-12-02 12:02:33 | INFO  | com.tcs.boot.FirstRestApplicationAOP | Started FirstRestApplicationAOP in 7.819 seconds (process running for 9.194)
+2025-12-02 12:04:24 | INFO  | org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] | Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-02 12:04:24 | INFO  | org.springframework.web.servlet.DispatcherServlet | Initializing Servlet 'dispatcherServlet'
+2025-12-02 12:04:24 | INFO  | org.springframework.web.servlet.DispatcherServlet | Completed initialization in 1 ms
+2025-12-02 12:04:24 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect | Before method invoked :: List com.tcs.boot.controller.LoanController.getLoans()
+2025-12-02 12:04:25 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect | After method invoked :: List com.tcs.boot.controller.LoanController.getLoans()
+2025-12-02 12:06:34 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect | Before method invoked :: List com.tcs.boot.controller.LoanController.getLoans()
+2025-12-02 12:06:34 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect | After method invoked :: List com.tcs.boot.controller.LoanController.getLoans()
+2025-12-02 12:08:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect | Before method invoked :: ResponseEntity com.tcs.boot.controller.LoanController.loanApplication(Loan)
+2025-12-02 12:08:09 | INFO  | com.tcs.boot.aop.RecourceInterceptorAscpect | After method invoked :: ResponseEntity com.tcs.boot.controller.LoanController.loanApplication(Loan)
+2025-12-02 12:22:16 | INFO  | org.springframework.boot.devtools.autoconfigure.LocalDevToolsAutoConfiguration$RestartingClassPathChangeChangedEventListener | Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2025-12-02 12:22:16 | INFO  | org.springframework.boot.web.embedded.tomcat.GracefulShutdown | Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-02 12:22:16 | INFO  | org.springframework.boot.web.embedded.tomcat.GracefulShutdown | Graceful shutdown complete
+2025-12-02 12:22:16 | INFO  | org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean | Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-12-02 12:22:16 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Shutdown initiated...
+2025-12-02 12:22:16 | INFO  | com.zaxxer.hikari.HikariDataSource | HikariPool-1 - Shutdown completed.
